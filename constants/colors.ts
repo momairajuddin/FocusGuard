@@ -1,0 +1,51 @@
+const primary = "#6366F1";
+const primaryDark = "#4F46E5";
+const teal = "#14B8A6";
+const navy = "#0F172A";
+
+export default {
+  light: {
+    text: "#0F172A",
+    textSecondary: "#64748B",
+    textMuted: "#94A3B8",
+    background: "#F8FAFC",
+    card: "#FFFFFF",
+    cardBorder: "#E2E8F0",
+    cardElevated: "#FFFFFF",
+    tint: primary,
+    tintDark: primaryDark,
+    teal,
+    navy,
+    tabIconDefault: "#94A3B8",
+    tabIconSelected: primary,
+    danger: "#EF4444",
+    warning: "#F59E0B",
+    success: "#10B981",
+    overlay: "rgba(15, 23, 42, 0.5)",
+    separator: "#F1F5F9",
+    inputBackground: "#F1F5F9",
+    shimmer: "#E2E8F0",
+  },
+  dark: {
+    text: "#F8FAFC",
+    textSecondary: "#94A3B8",
+    textMuted: "#64748B",
+    background: "#0B0F1A",
+    card: "#151B2B",
+    cardBorder: "#1E293B",
+    cardElevated: "#1A2236",
+    tint: primary,
+    tintDark: primaryDark,
+    teal,
+    navy,
+    tabIconDefault: "#64748B",
+    tabIconSelected: primary,
+    danger: "#F87171",
+    warning: "#FBBF24",
+    success: "#34D399",
+    overlay: "rgba(0, 0, 0, 0.7)",
+    separator: "#1E293B",
+    inputBackground: "#1E293B",
+    shimmer: "#1E293B",
+  },
+};
